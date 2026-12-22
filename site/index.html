@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quickdraw: every new lead gets a reply in seconds, and a booking</title>
+  <meta name="description" content="Quickdraw texts back new enquiries and missed calls in seconds, answers from your own services and saved answers, and books people into free times. For salons, clinics, studios and home services. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Quickdraw" width="180" height="48">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/quickdraw#install-it">Install</a><a href="https://github.com/amancollective/quickdraw">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Every new lead gets a reply in seconds. <em>And a booking.</em></h1>
+      <p>Someone fills in your form at 8 PM, or calls while you're with a client. By morning they've booked with whoever answered first. Quickdraw texts them back straight away, answers their questions from your own information, and books them into a free time.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="https://github.com/amancollective/quickdraw#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Quickdraw's page for Dana Reid, who asked on Tuesday at 8:04 PM for a cut and colour on Saturday: Quickdraw replied in the same minute with two Saturday times, and she booked 3 PM two minutes later.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Texts back in seconds</b>New enquiries from your form, your ads and your booking widget, and calls you missed, from your own Twilio number.</li>
+        <li><b>Answers from your information</b>Your services, prices and saved answers to common questions, such as parking or gift cards. Nothing made up.</li>
+        <li><b>Books into free times</b>From your opening hours and your own calendar's busy times, with a reminder before.</li>
+        <li><b>Hands you the tricky ones</b>With a text to you, and a summary of the day's leads and bookings each evening.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Quickdraw</b> on your own server, with Docker or on Render.</li>
+        <li><b>Connect Twilio</b>, your forms and, if you like, your calendar's private address and your phone, so missed calls are caught.</li>
+        <li><b>Add your services and answers.</b> Quickdraw replies from them, and you see every conversation.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v quickdraw-data:/data \
+  -e QUICKDRAW_PASSWORD='choose-a-long-password' \
+  -e QUICKDRAW_PUBLIC_URL='https://leads.yourbusiness.com' \
+  quickdraw</pre>
+    </section>
+    <section class="card">
+      <h2>Careful with your name</h2>
+      <p>Quickdraw texts only people who ticked the box on your form, agreed on the phone or called you, and texting back missed calls is off until you turn it on. A STOP reply ends all texts. It says it's automated when asked, and it never guesses: a question your answers don't cover goes to you.</p>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Quickdraw is made by Aman Dudeja. To get it set up for your business, with services and answers that fit, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Quickdraw is open source under the GNU AGPL, version 3. The demo's business, people and texts are made up. Twilio is a trademark of its owner; Quickdraw isn't made by Twilio or connected with it.</footer>
+</body>
+</html>

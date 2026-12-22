@@ -1,0 +1,20 @@
+@font-face { font-family: 'Inter Tight'; src: url('/fonts/inter-tight.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #F4F5F8; color: #4A546B; font: 16px/1.55 'Inter Tight', system-ui, sans-serif; }
+.ap { max-width: 520px; margin: 0 auto; padding: 36px 20px 24px; }
+header { margin-bottom: 18px; }
+.co { margin: 0 0 4px; font-size: 13px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: #4A546B; }
+h1 { margin: 0; color: #1F2A44; font-size: clamp(28px, 7vw, 38px); line-height: 1.1; letter-spacing: -.02em; }
+.where { margin: 6px 0 0; color: #4A546B; }
+.card { background: #fff; border: 1px solid #E7E9EF; border-radius: 16px; padding: 20px; display: grid; gap: 16px; }
+label { display: grid; gap: 5px; font-weight: 600; color: #1F2A44; font-size: 15px; }
+.hint { font-weight: 400; color: #5F6880; font-size: 13px; }
+input, textarea { font: inherit; color: #1F2A44; border: 1px solid #D8DCE6; border-radius: 10px; padding: 11px 12px; width: 100%; background: #fff; }
+input:focus, textarea:focus, button:focus-visible { outline: 2px solid #1F2A44; outline-offset: 2px; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; font-size: 14.5px; }
+.check input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: #1F2A44; }
+button { font: inherit; font-weight: 700; font-size: 17px; color: #fff; background: #1F2A44; border: 0; border-radius: 12px; padding: 14px 18px; cursor: pointer; }
+.err { margin: 0; background: #FDE3E7; color: #A3122B; border-radius: 10px; padding: 10px 12px; }
+.fine { margin: 0; font-size: 13px; color: #5F6880; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.ap-foot { text-align: center; font-size: 13px; color: #5F6880; padding: 0 20px 30px; }

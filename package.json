@@ -1,0 +1,35 @@
+{
+  "name": "quickdraw",
+  "version": "1.0.0",
+  "description": "Texts back new enquiries and missed calls in seconds, answers from your own services, prices and saved answers, and books people into free times. For salons, clinics, studios and home services. Hands anything it can't answer to you, and sends you a summary each evening. Uses your own Twilio number. You host it.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/quickdraw",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/quickdraw.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/quickdraw/issues"
+  },
+  "keywords": [
+    "lead-response",
+    "missed-call-text-back",
+    "sms",
+    "twilio",
+    "appointment-booking",
+    "small-business",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  }
+}
